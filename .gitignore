@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local runtime data
+work/
+reports/
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+
+# Photo/archive inputs and generated exports
+source/
+dest/
+organized/
+*.tar
+*.tar.gz
+*.tgz
+
+# Private planning notes
+docs/prompt*.md
+docs/improved-prompt*.md
+docs/*-findings.md
+docs/*-sources.md
+docs/apple-photos.md
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
